@@ -42,8 +42,6 @@ PERL_LOCAL_LIB_ROOT="$HOME/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"
 PERL_MB_OPT="--install_base \"$HOME/perl5\""; export PERL_MB_OPT;
 PERL_MM_OPT="INSTALL_BASE=$HOME/perl5"; export PERL_MM_OPT;
 
-pathmunge $PHOME/tools/bin before
-
 # add precommit and hnd from wlan-utils
 pathmunge /usr/local/opt/wlan-utils/bca/bin/ before
 
@@ -63,3 +61,5 @@ export PIP_INDEX_URL="$(python3 -m pip config get global.index-url)"
 export HOMEBREW_PIP_INDEX_URL="$PIP_INDEX_URL"
 export PHOME=/Volumes/Code
 alias cdp='cd $PHOME'
+pathmunge $PHOME/tools/bin before
+
