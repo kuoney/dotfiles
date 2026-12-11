@@ -28,7 +28,7 @@ if [ -f "$(brew --prefix)/opt/bash-git-prompt/share/gitprompt.sh" ]; then
 	__GIT_PROMPT_DIR=$(brew --prefix)/opt/bash-git-prompt/share
 	source "$(brew --prefix)/opt/bash-git-prompt/share/gitprompt.sh"
 fi
-source /usr/local/etc/bash_completion.d/git-completion.bash
+source "$(brew --prefix git)/etc/bash_completion.d/git-completion.bash"
 
 # Alternative to dircolors on Mac
 export CLICOLOR=1
@@ -43,7 +43,7 @@ PERL_MB_OPT="--install_base \"$HOME/perl5\""; export PERL_MB_OPT;
 PERL_MM_OPT="INSTALL_BASE=$HOME/perl5"; export PERL_MM_OPT;
 
 # add precommit and hnd from wlan-utils
-pathmunge /usr/local/opt/wlan-utils/bca/bin/ before
+pathmunge $(brew --prefix wlan-utils)/opt/wlan-utils/bca/bin/ before
 
 # For brew
 pathmunge /usr/local/bin before
